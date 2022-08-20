@@ -50,7 +50,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[thunderClient.ts:40](https://github.com/novagen/thunder/blob/f69f636/src/thunderClient.ts#L40)
+[thunderClient.ts:40](https://github.com/novagen/thunder/blob/f629646/src/thunderClient.ts#L40)
 
 ## Properties
 
@@ -62,7 +62,7 @@ Emitted when the websocket is closed.
 
 #### Defined in
 
-[thunderClient.ts:16](https://github.com/novagen/thunder/blob/f69f636/src/thunderClient.ts#L16)
+[thunderClient.ts:16](https://github.com/novagen/thunder/blob/f629646/src/thunderClient.ts#L16)
 
 ___
 
@@ -74,7 +74,7 @@ Emitted if an error occurs.
 
 #### Defined in
 
-[thunderClient.ts:8](https://github.com/novagen/thunder/blob/f69f636/src/thunderClient.ts#L8)
+[thunderClient.ts:8](https://github.com/novagen/thunder/blob/f629646/src/thunderClient.ts#L8)
 
 ___
 
@@ -86,7 +86,7 @@ Emitted when a heartbeat is received.
 
 #### Defined in
 
-[thunderClient.ts:12](https://github.com/novagen/thunder/blob/f69f636/src/thunderClient.ts#L12)
+[thunderClient.ts:12](https://github.com/novagen/thunder/blob/f629646/src/thunderClient.ts#L12)
 
 ___
 
@@ -98,7 +98,7 @@ Emitted when the websocket is opened.
 
 #### Defined in
 
-[thunderClient.ts:14](https://github.com/novagen/thunder/blob/f69f636/src/thunderClient.ts#L14)
+[thunderClient.ts:14](https://github.com/novagen/thunder/blob/f629646/src/thunderClient.ts#L14)
 
 ___
 
@@ -110,7 +110,7 @@ Emitted when the client is started.
 
 #### Defined in
 
-[thunderClient.ts:20](https://github.com/novagen/thunder/blob/f69f636/src/thunderClient.ts#L20)
+[thunderClient.ts:20](https://github.com/novagen/thunder/blob/f629646/src/thunderClient.ts#L20)
 
 ___
 
@@ -122,7 +122,7 @@ Emitted when the client is stopped.
 
 #### Defined in
 
-[thunderClient.ts:22](https://github.com/novagen/thunder/blob/f69f636/src/thunderClient.ts#L22)
+[thunderClient.ts:22](https://github.com/novagen/thunder/blob/f629646/src/thunderClient.ts#L22)
 
 ___
 
@@ -134,7 +134,7 @@ Emitted when a lightning strike is received.
 
 #### Defined in
 
-[thunderClient.ts:10](https://github.com/novagen/thunder/blob/f69f636/src/thunderClient.ts#L10)
+[thunderClient.ts:10](https://github.com/novagen/thunder/blob/f629646/src/thunderClient.ts#L10)
 
 ___
 
@@ -146,7 +146,7 @@ Emitted when a timeout occurs. The client will try to reconnect.
 
 #### Defined in
 
-[thunderClient.ts:24](https://github.com/novagen/thunder/blob/f69f636/src/thunderClient.ts#L24)
+[thunderClient.ts:24](https://github.com/novagen/thunder/blob/f629646/src/thunderClient.ts#L24)
 
 ___
 
@@ -158,7 +158,7 @@ Emitted when the websocket connection was unauthorized.
 
 #### Defined in
 
-[thunderClient.ts:18](https://github.com/novagen/thunder/blob/f69f636/src/thunderClient.ts#L18)
+[thunderClient.ts:18](https://github.com/novagen/thunder/blob/f629646/src/thunderClient.ts#L18)
 
 ## Methods
 
@@ -180,7 +180,7 @@ Start the client.
 
 #### Defined in
 
-[thunderClient.ts:51](https://github.com/novagen/thunder/blob/f69f636/src/thunderClient.ts#L51)
+[thunderClient.ts:51](https://github.com/novagen/thunder/blob/f629646/src/thunderClient.ts#L51)
 
 ___
 
@@ -202,4 +202,4 @@ Stop the client.
 
 #### Defined in
 
-[thunderClient.ts:70](https://github.com/novagen/thunder/blob/f69f636/src/thunderClient.ts#L70)
+[thunderClient.ts:70](https://github.com/novagen/thunder/blob/f629646/src/thunderClient.ts#L70)
