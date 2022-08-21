@@ -39,7 +39,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[client.ts:22](https://github.com/novagen/thunder/blob/25f513f/src/client.ts#L22)
+[client.ts:22](https://github.com/novagen/thunder/blob/4352d34/src/client.ts#L22)
 
 ## Methods
 
@@ -57,7 +57,7 @@ The current websocket connection.
 
 #### Defined in
 
-[client.ts:72](https://github.com/novagen/thunder/blob/25f513f/src/client.ts#L72)
+[client.ts:72](https://github.com/novagen/thunder/blob/4352d34/src/client.ts#L72)
 
 ___
 
@@ -79,7 +79,7 @@ Start the client.
 
 #### Defined in
 
-[client.ts:33](https://github.com/novagen/thunder/blob/25f513f/src/client.ts#L33)
+[client.ts:33](https://github.com/novagen/thunder/blob/4352d34/src/client.ts#L33)
 
 ___
 
@@ -101,4 +101,4 @@ Stop the client.
 
 #### Defined in
 
-[client.ts:56](https://github.com/novagen/thunder/blob/25f513f/src/client.ts#L56)
+[client.ts:56](https://github.com/novagen/thunder/blob/4352d34/src/client.ts#L56)
