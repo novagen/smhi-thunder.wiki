@@ -14,7 +14,7 @@
 
 ### Methods
 
-- [getClient](../wiki/Client#getclient)
+- [getWebSocket](../wiki/Client#getwebsocket)
 - [start](../wiki/Client#start)
 - [stop](../wiki/Client#stop)
 
@@ -39,13 +39,13 @@ EventEmitter.constructor
 
 #### Defined in
 
-[client.ts:22](https://github.com/novagen/thunder/blob/a53593c/src/client.ts#L22)
+[client.ts:21](https://github.com/novagen/thunder/blob/5071a98/src/client.ts#L21)
 
 ## Methods
 
-### <a id="getclient" name="getclient"></a> getClient
+### <a id="getwebsocket" name="getwebsocket"></a> getWebSocket
 
-▸ **getClient**(): ``null`` \| `WebSocket`
+▸ **getWebSocket**(): ``null`` \| `WebSocket`
 
 Get the current websocket connection.
 
@@ -57,7 +57,7 @@ The current websocket connection.
 
 #### Defined in
 
-[client.ts:72](https://github.com/novagen/thunder/blob/a53593c/src/client.ts#L72)
+[client.ts:71](https://github.com/novagen/thunder/blob/5071a98/src/client.ts#L71)
 
 ___
 
@@ -79,7 +79,7 @@ Start the client.
 
 #### Defined in
 
-[client.ts:33](https://github.com/novagen/thunder/blob/a53593c/src/client.ts#L33)
+[client.ts:32](https://github.com/novagen/thunder/blob/5071a98/src/client.ts#L32)
 
 ___
 
@@ -101,4 +101,4 @@ Stop the client.
 
 #### Defined in
 
-[client.ts:56](https://github.com/novagen/thunder/blob/a53593c/src/client.ts#L56)
+[client.ts:55](https://github.com/novagen/thunder/blob/5071a98/src/client.ts#L55)
