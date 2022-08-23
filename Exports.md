@@ -2,6 +2,10 @@
 
 ## Table of contents
 
+### Modules
+
+- [&lt;internal\&gt;](../wiki/%3Cinternal%3E)
+
 ### Classes
 
 - [Client](../wiki/Client)
@@ -26,13 +30,15 @@ ThunderClient configuration.
 
 | Name | Type |
 | :------ | :------ |
+| `interval` | `number` |
 | `password` | `string` \| `undefined` |
+| `timeout` | `number` |
 | `url` | `string` |
 | `username` | `string` \| `undefined` |
 
 #### Defined in
 
-[types/config.ts:4](https://github.com/novagen/thunder/blob/5071a98/src/types/config.ts#L4)
+[types/config.ts:4](https://github.com/novagen/thunder/blob/2e3ef48/src/types/config.ts#L4)
 
 ___
 
@@ -51,7 +57,7 @@ Lightning strike meta data.
 
 #### Defined in
 
-[types/smhi/Meta.ts:4](https://github.com/novagen/thunder/blob/5071a98/src/types/smhi/Meta.ts#L4)
+[types/smhi/Meta.ts:4](https://github.com/novagen/thunder/blob/2e3ef48/src/types/smhi/Meta.ts#L4)
 
 ___
 
@@ -71,7 +77,7 @@ Lightning strike position.
 
 #### Defined in
 
-[types/smhi/Position.ts:4](https://github.com/novagen/thunder/blob/5071a98/src/types/smhi/Position.ts#L4)
+[types/smhi/Position.ts:4](https://github.com/novagen/thunder/blob/2e3ef48/src/types/smhi/Position.ts#L4)
 
 ___
 
@@ -92,4 +98,4 @@ Lightning strike data.
 
 #### Defined in
 
-[types/smhi/Strike.ts:7](https://github.com/novagen/thunder/blob/5071a98/src/types/smhi/Strike.ts#L7)
+[types/smhi/Strike.ts:7](https://github.com/novagen/thunder/blob/2e3ef48/src/types/smhi/Strike.ts#L7)
