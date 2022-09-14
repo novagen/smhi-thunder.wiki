@@ -38,7 +38,7 @@ ThunderClient configuration.
 
 #### Defined in
 
-[types/config.ts:4](https://github.com/novagen/thunder/blob/d92b6c9/src/types/config.ts#L4)
+[types/config.ts:4](https://github.com/novagen/thunder/blob/0e4de2f/src/types/config.ts#L4)
 
 ___
 
@@ -57,7 +57,7 @@ Lightning strike meta data.
 
 #### Defined in
 
-[types/smhi/Meta.ts:4](https://github.com/novagen/thunder/blob/d92b6c9/src/types/smhi/Meta.ts#L4)
+[types/smhi/Meta.ts:4](https://github.com/novagen/thunder/blob/0e4de2f/src/types/smhi/Meta.ts#L4)
 
 ___
 
@@ -77,7 +77,7 @@ Lightning strike position.
 
 #### Defined in
 
-[types/smhi/Position.ts:4](https://github.com/novagen/thunder/blob/d92b6c9/src/types/smhi/Position.ts#L4)
+[types/smhi/Position.ts:4](https://github.com/novagen/thunder/blob/0e4de2f/src/types/smhi/Position.ts#L4)
 
 ___
 
@@ -98,4 +98,4 @@ Lightning strike data.
 
 #### Defined in
 
-[types/smhi/Strike.ts:7](https://github.com/novagen/thunder/blob/d92b6c9/src/types/smhi/Strike.ts#L7)
+[types/smhi/Strike.ts:7](https://github.com/novagen/thunder/blob/0e4de2f/src/types/smhi/Strike.ts#L7)
