@@ -1,4 +1,4 @@
-## @novagen/thunder
+## @novagen/smhi-thunder
 
 - [Home](../wiki/Home)
 - [Exports](../wiki/Exports)

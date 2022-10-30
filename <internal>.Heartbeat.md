@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[heartbeat.ts:8](https://github.com/novagen/thunder/blob/ee739da/src/heartbeat.ts#L8)
+[heartbeat.ts:8](https://github.com/novagen/smhi-thunder/blob/3361621/src/heartbeat.ts#L8)
 
 ## Methods
 
@@ -44,7 +44,7 @@
 
 #### Defined in
 
-[heartbeat.ts:26](https://github.com/novagen/thunder/blob/ee739da/src/heartbeat.ts#L26)
+[heartbeat.ts:26](https://github.com/novagen/smhi-thunder/blob/3361621/src/heartbeat.ts#L26)
 
 ___
 
@@ -58,7 +58,7 @@ ___
 
 #### Defined in
 
-[heartbeat.ts:14](https://github.com/novagen/thunder/blob/ee739da/src/heartbeat.ts#L14)
+[heartbeat.ts:14](https://github.com/novagen/smhi-thunder/blob/3361621/src/heartbeat.ts#L14)
 
 ___
 
@@ -72,4 +72,4 @@ ___
 
 #### Defined in
 
-[heartbeat.ts:19](https://github.com/novagen/thunder/blob/ee739da/src/heartbeat.ts#L19)
+[heartbeat.ts:19](https://github.com/novagen/smhi-thunder/blob/3361621/src/heartbeat.ts#L19)
