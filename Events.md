@@ -34,7 +34,7 @@ Emitted when the websocket is closed.
 
 #### Defined in
 
-[events.ts:11](https://github.com/novagen/smhi-thunder/blob/6b92392/src/events.ts#L11)
+[events.ts:11](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/events.ts#L11)
 
 ___
 
@@ -46,7 +46,7 @@ Emitted if an error occurs.
 
 #### Defined in
 
-[events.ts:3](https://github.com/novagen/smhi-thunder/blob/6b92392/src/events.ts#L3)
+[events.ts:3](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/events.ts#L3)
 
 ___
 
@@ -58,7 +58,7 @@ Emitted when a heartbeat is received.
 
 #### Defined in
 
-[events.ts:7](https://github.com/novagen/smhi-thunder/blob/6b92392/src/events.ts#L7)
+[events.ts:7](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/events.ts#L7)
 
 ___
 
@@ -70,7 +70,7 @@ Emitted when the websocket is opened.
 
 #### Defined in
 
-[events.ts:9](https://github.com/novagen/smhi-thunder/blob/6b92392/src/events.ts#L9)
+[events.ts:9](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/events.ts#L9)
 
 ___
 
@@ -82,7 +82,7 @@ Emitted when the client is started.
 
 #### Defined in
 
-[events.ts:15](https://github.com/novagen/smhi-thunder/blob/6b92392/src/events.ts#L15)
+[events.ts:15](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/events.ts#L15)
 
 ___
 
@@ -94,7 +94,7 @@ Emitted when the client is stopped.
 
 #### Defined in
 
-[events.ts:17](https://github.com/novagen/smhi-thunder/blob/6b92392/src/events.ts#L17)
+[events.ts:17](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/events.ts#L17)
 
 ___
 
@@ -106,7 +106,7 @@ Emitted when a lightning strike is received.
 
 #### Defined in
 
-[events.ts:5](https://github.com/novagen/smhi-thunder/blob/6b92392/src/events.ts#L5)
+[events.ts:5](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/events.ts#L5)
 
 ___
 
@@ -118,7 +118,7 @@ Emitted when a timeout occurs. The client will try to reconnect.
 
 #### Defined in
 
-[events.ts:19](https://github.com/novagen/smhi-thunder/blob/6b92392/src/events.ts#L19)
+[events.ts:19](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/events.ts#L19)
 
 ___
 
@@ -130,4 +130,4 @@ Emitted when the websocket connection was unauthorized.
 
 #### Defined in
 
-[events.ts:13](https://github.com/novagen/smhi-thunder/blob/6b92392/src/events.ts#L13)
+[events.ts:13](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/events.ts#L13)

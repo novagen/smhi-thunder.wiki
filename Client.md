@@ -46,7 +46,7 @@ EventEmitter.constructor
 
 #### Defined in
 
-[client.ts:27](https://github.com/novagen/smhi-thunder/blob/6b92392/src/client.ts#L27)
+[client.ts:27](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/client.ts#L27)
 
 ## Accessors
 
@@ -64,7 +64,7 @@ The configuration.
 
 #### Defined in
 
-[client.ts:42](https://github.com/novagen/smhi-thunder/blob/6b92392/src/client.ts#L42)
+[client.ts:42](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/client.ts#L42)
 
 ___
 
@@ -82,7 +82,7 @@ The heartbeat monitor.
 
 #### Defined in
 
-[client.ts:50](https://github.com/novagen/smhi-thunder/blob/6b92392/src/client.ts#L50)
+[client.ts:50](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/client.ts#L50)
 
 ## Methods
 
@@ -100,7 +100,7 @@ The current websocket connection.
 
 #### Defined in
 
-[client.ts:98](https://github.com/novagen/smhi-thunder/blob/6b92392/src/client.ts#L98)
+[client.ts:98](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/client.ts#L98)
 
 ___
 
@@ -122,7 +122,7 @@ Start the client.
 
 #### Defined in
 
-[client.ts:59](https://github.com/novagen/smhi-thunder/blob/6b92392/src/client.ts#L59)
+[client.ts:59](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/client.ts#L59)
 
 ___
 
@@ -144,4 +144,4 @@ Stop the client.
 
 #### Defined in
 
-[client.ts:82](https://github.com/novagen/smhi-thunder/blob/6b92392/src/client.ts#L82)
+[client.ts:82](https://github.com/novagen/smhi-thunder/blob/afdc72a/src/client.ts#L82)
