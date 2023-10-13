@@ -20,7 +20,7 @@
 
 ## Constructors
 
-### <a id="constructor" name="constructor"></a> constructor
+### constructor
 
 • **new Client**(`username?`, `password?`)
 
@@ -39,11 +39,11 @@ EventEmitter.constructor
 
 #### Defined in
 
-[client.ts:22](https://github.com/novagen/smhi-thunder/blob/9876f3d/src/client.ts#L22)
+[client.ts:22](https://github.com/novagen/smhi-thunder/blob/b13dd53/src/client.ts#L22)
 
 ## Methods
 
-### <a id="getwebsocket" name="getwebsocket"></a> getWebSocket
+### getWebSocket
 
 ▸ **getWebSocket**(): ``null`` \| `WebSocket`
 
@@ -57,11 +57,11 @@ The current websocket connection.
 
 #### Defined in
 
-[client.ts:77](https://github.com/novagen/smhi-thunder/blob/9876f3d/src/client.ts#L77)
+[client.ts:77](https://github.com/novagen/smhi-thunder/blob/b13dd53/src/client.ts#L77)
 
 ___
 
-### <a id="start" name="start"></a> start
+### start
 
 ▸ **start**(`noEmit?`): `Promise`<`void`\>
 
@@ -79,11 +79,11 @@ Start the client.
 
 #### Defined in
 
-[client.ts:38](https://github.com/novagen/smhi-thunder/blob/9876f3d/src/client.ts#L38)
+[client.ts:38](https://github.com/novagen/smhi-thunder/blob/b13dd53/src/client.ts#L38)
 
 ___
 
-### <a id="stop" name="stop"></a> stop
+### stop
 
 ▸ **stop**(`noEmit?`): `void`
 
@@ -101,4 +101,4 @@ Stop the client.
 
 #### Defined in
 
-[client.ts:61](https://github.com/novagen/smhi-thunder/blob/9876f3d/src/client.ts#L61)
+[client.ts:61](https://github.com/novagen/smhi-thunder/blob/b13dd53/src/client.ts#L61)

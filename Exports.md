@@ -2,10 +2,6 @@
 
 ## Table of contents
 
-### Modules
-
-- [&lt;internal\&gt;](../wiki/%3Cinternal%3E)
-
 ### Classes
 
 - [Client](../wiki/Client)
@@ -20,7 +16,7 @@
 
 ## Type Aliases
 
-### <a id="config" name="config"></a> Config
+### Config
 
 Ƭ **Config**: `Object`
 
@@ -38,11 +34,11 @@ ThunderClient configuration.
 
 #### Defined in
 
-[types/config.ts:4](https://github.com/novagen/smhi-thunder/blob/9876f3d/src/types/config.ts#L4)
+[types/config.ts:4](https://github.com/novagen/smhi-thunder/blob/b13dd53/src/types/config.ts#L4)
 
 ___
 
-### <a id="meta" name="meta"></a> Meta
+### Meta
 
 Ƭ **Meta**: `Object`
 
@@ -57,11 +53,11 @@ Lightning strike meta data.
 
 #### Defined in
 
-[types/smhi/Meta.ts:4](https://github.com/novagen/smhi-thunder/blob/9876f3d/src/types/smhi/Meta.ts#L4)
+[types/smhi/Meta.ts:4](https://github.com/novagen/smhi-thunder/blob/b13dd53/src/types/smhi/Meta.ts#L4)
 
 ___
 
-### <a id="position" name="position"></a> Position
+### Position
 
 Ƭ **Position**: `Object`
 
@@ -77,11 +73,11 @@ Lightning strike position.
 
 #### Defined in
 
-[types/smhi/Position.ts:4](https://github.com/novagen/smhi-thunder/blob/9876f3d/src/types/smhi/Position.ts#L4)
+[types/smhi/Position.ts:4](https://github.com/novagen/smhi-thunder/blob/b13dd53/src/types/smhi/Position.ts#L4)
 
 ___
 
-### <a id="strike" name="strike"></a> Strike
+### Strike
 
 Ƭ **Strike**: `Object`
 
@@ -98,4 +94,4 @@ Lightning strike data.
 
 #### Defined in
 
-[types/smhi/Strike.ts:7](https://github.com/novagen/smhi-thunder/blob/9876f3d/src/types/smhi/Strike.ts#L7)
+[types/smhi/Strike.ts:7](https://github.com/novagen/smhi-thunder/blob/b13dd53/src/types/smhi/Strike.ts#L7)
