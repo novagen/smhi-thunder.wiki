@@ -12,6 +12,11 @@
 
 - [constructor](../wiki/Client#constructor)
 
+### Accessors
+
+- [config](../wiki/Client#config)
+- [heartbeat](../wiki/Client#heartbeat)
+
 ### Methods
 
 - [getWebSocket](../wiki/Client#getwebsocket)
@@ -39,7 +44,35 @@ EventEmitter.constructor
 
 #### Defined in
 
-[client.ts:22](https://github.com/novagen/smhi-thunder/blob/023890a/src/client.ts#L22)
+[client.ts:22](https://github.com/novagen/smhi-thunder/blob/362300b/src/client.ts#L22)
+
+## Accessors
+
+### config
+
+• `get` **config**(): [`Config`](../wiki/Exports#config)
+
+#### Returns
+
+[`Config`](../wiki/Exports#config)
+
+#### Defined in
+
+[client.ts:33](https://github.com/novagen/smhi-thunder/blob/362300b/src/client.ts#L33)
+
+___
+
+### heartbeat
+
+• `get` **heartbeat**(): `Heartbeat`
+
+#### Returns
+
+`Heartbeat`
+
+#### Defined in
+
+[client.ts:37](https://github.com/novagen/smhi-thunder/blob/362300b/src/client.ts#L37)
 
 ## Methods
 
@@ -57,7 +90,7 @@ The current websocket connection.
 
 #### Defined in
 
-[client.ts:77](https://github.com/novagen/smhi-thunder/blob/023890a/src/client.ts#L77)
+[client.ts:85](https://github.com/novagen/smhi-thunder/blob/362300b/src/client.ts#L85)
 
 ___
 
@@ -79,7 +112,7 @@ Start the client.
 
 #### Defined in
 
-[client.ts:38](https://github.com/novagen/smhi-thunder/blob/023890a/src/client.ts#L38)
+[client.ts:46](https://github.com/novagen/smhi-thunder/blob/362300b/src/client.ts#L46)
 
 ___
 
@@ -101,4 +134,4 @@ Stop the client.
 
 #### Defined in
 
-[client.ts:61](https://github.com/novagen/smhi-thunder/blob/023890a/src/client.ts#L61)
+[client.ts:69](https://github.com/novagen/smhi-thunder/blob/362300b/src/client.ts#L69)
